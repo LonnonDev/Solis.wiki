@@ -1,1 +1,1 @@
-**Tokeninator is Deprecated and is merged with Lexer**
+(Home)[https://github.com/LonnonDev/Solis/wiki]
