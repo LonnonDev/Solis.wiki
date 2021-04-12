@@ -1,5 +1,5 @@
   <a href="https://github.com/LonnonDev/Solis/wiki/Lexer">
-    <img alt="deprecated" src="https://img.shields.io/badge/Tokeninator-Deprecated-red">
+    <img alt="deprecated" src="https://img.shields.io/badge/Tokenizer-Deprecated-red">
   </a>
 
   # Tokenizer #
