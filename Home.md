@@ -7,11 +7,11 @@ This wiki will organize features of Solis into a readable documentation form.
 Page Title | Description
 -----------|------------
 [Lexer](https://github.com/LonnonDev/Solis/wiki/Lexer) | Turns code into a Tokenized version
-[Tokeninator](https://github.com/LonnonDev/Solis/wiki/Tokeninator) | Turns code into a Tokenized Version (Combined into Lexer)
+[Tokenizer](https://github.com/LonnonDev/Solis/wiki/Tokenizer) | Turns code into a Tokenized Version (Combined into Lexer) **Deprecated**
 
 
 ## Deprecated Pages ##
 
 Page Title | Description
 -----------|------------
-[Tokeninator](https://github.com/LonnonDev/Solis/wiki/Tokeninator) | Turns code into a Tokenized Version
+[Tokenizer](https://github.com/LonnonDev/Solis/wiki/Tokenizer) | Turns code into a Tokenized Version
