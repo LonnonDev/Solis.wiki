@@ -1,7 +1,7 @@
 - `outln`: `{arg}\n`
   - Takes argument of string prints with newline
 - `out`: `{arg}`
-  - Takes argument of string 
+  - Takes argument of string prints without newline
 - `vent`: `exit()`
   - Type of Void
   - Exits the program
