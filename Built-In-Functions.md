@@ -1,0 +1,8 @@
+- `outln`: `{arg}\n`
+  - Takes argument of string prints with newline
+- `out`: `{arg}`
+  - Takes argument of string 
+- `vent`: `exit()`
+  - Type of Void
+  - Exits the program
+  - Fun fact: This function is named after Among us venting
